@@ -1,0 +1,16 @@
+seed: 42
+csv_chunk_rows: 16000
+per_class_rows: 8000
+minimum_class_rows: 20
+batch_csv_mb: 20
+batch_csv_rows: 20000
+prediction_chunk_rows: 128
+disk_reserve_gib: 50
+memory_warning_mib: 1024
+memory_stop_mib: 256
+process_target_mib: 8192
+presets:
+  Quick Test: {qubits: 4, layers: 1, epochs: 4, batch: 16, workers: 2, train: 320, kernel_train: 320, validation: 128, test: 256}
+  Standard Training: {qubits: 6, layers: 2, epochs: 20, batch: 16, workers: 4, train: 1600, kernel_train: 480, validation: 256, test: 512}
+  Extended Training: {qubits: 8, layers: 3, epochs: 25, batch: 32, workers: 6, train: 5000, kernel_train: 1000, validation: 512, test: 1000}
+

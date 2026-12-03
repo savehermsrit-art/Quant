@@ -1,0 +1,21 @@
+{
+  "dataset": "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c",
+  "config": {
+    "qubits": 6,
+    "layers": 2,
+    "epochs": 10,
+    "batch": 16,
+    "workers": 2,
+    "train": 480,
+    "validation": 256,
+    "test": 512,
+    "algorithm": "VQC",
+    "mode": "multiclass",
+    "method": "selection",
+    "seed": 42,
+    "lr": 0.025,
+    "patience": 5,
+    "balanced": true,
+    "categories": null
+  }
+}

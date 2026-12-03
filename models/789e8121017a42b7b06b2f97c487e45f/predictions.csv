@@ -1,0 +1,513 @@
+id,category,original_label,actual,predicted,score,correct
+00b091091b0de35b,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+01ab07356da2571b,7,Web Attack - Brute Force,HTTP/Web brute force,HTTP/Web brute force,1.0,True
+04250fbab216e788,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+047a623bdb799de3,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+04c10f26c405f5b5,1,DoS Hulk,DoS,DoS,0.8577932946682948,True
+050413b1f306366c,0,BENIGN,Benign,Benign,1.0,True
+0525027da855b50f,2,DDoS,DDoS,DDoS,1.0,True
+0896e0ecb58c4c7b,3,Portscan,Port scanning,Port scanning,1.0,True
+08b92825e58fc02d,2,DDoS,DDoS,DDoS,0.6361111111111112,True
+08cbd86aaad54519,0,BENIGN,Benign,Benign,0.9916666666666667,True
+08cfc48405f6cbcc,2,DDoS,DDoS,DDoS,0.8651943195693191,True
+08df9788b2402cfe,0,BENIGN,Benign,Port scanning,0.55,False
+091fea225d08fe78,6,Botnet,Botnet,Botnet,1.0,True
+095f9ff8a1447236,1,DoS Hulk,DoS,DoS,0.9072420634920635,True
+09e72e76795cba22,2,DDoS,DDoS,DDoS,0.5030652686738214,True
+09ebc909c8eb7aa4,3,Portscan,Port scanning,Port scanning,1.0,True
+09ff329bc94116f5,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+0a3e998add5aedbf,1,DoS Hulk,DoS,DoS,1.0,True
+0a42cd876614df65,0,BENIGN,Benign,Benign,1.0,True
+0a58739b66e5decb,0,BENIGN,Benign,Benign,0.9333333333333333,True
+0b341fa4e5b1dd9b,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+0b40093a6f2d8f8e,0,BENIGN,Benign,Benign,0.6166666666666667,True
+0b672b12f10dfe70,1,DoS Hulk,DoS,DoS,0.8577932946682948,True
+0b6c3d82fdec6ee4,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+0b90dfb04aa06afa,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+0ba81c40ddae8494,1,DoS Hulk,DoS,DDoS,0.6196445683945682,False
+0bc35e3ab26e2b4b,0,BENIGN,Benign,Benign,1.0,True
+0be40c7307ce5198,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+0c124882d7b215da,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+0c198bca35a12b81,1,DoS Hulk,DoS,DoS,0.8854166666666666,True
+0c4843b4fecd1d51,1,DoS Hulk,DoS,DDoS,0.9666666666666667,False
+0c4cbfa302eba47c,2,DDoS,DDoS,DDoS,0.913358861855379,True
+0c4e2f922570dbcc,0,BENIGN,Benign,Benign,0.9916666666666667,True
+0e416cc79ba78d83,2,DDoS,DDoS,DDoS,0.6078347347097346,True
+0e4564f4f8d2a969,3,Portscan,Port scanning,Port scanning,0.8333333333333334,True
+0e54d9d19727d000,0,BENIGN,Benign,Benign,1.0,True
+0eaf8047ffd624a7,1,DoS Hulk,DoS,DDoS,0.913358861855379,False
+0f0d3a4fe8606e2a,4,SSH-Patator,SSH brute force,SSH brute force,0.9416666666666667,True
+0fabd625ad515a06,0,BENIGN,Benign,Benign,1.0,True
+1077ac89ce519266,0,BENIGN,Benign,Benign,1.0,True
+10963ade968279ff,1,DoS Hulk,DoS,DoS,0.9824999999999999,True
+10be13f820c8b511,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+10f9190edb03ebda,1,DoS Hulk,DoS,DDoS,0.5030652686738214,False
+11797a02b42c092d,1,DoS Hulk,DoS,DoS,0.8005555555555556,True
+119ce47de8e31d45,2,DDoS,DDoS,DDoS,0.6196445683945682,True
+1255bafa44174688,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+12595479592ac7f6,0,BENIGN,Benign,Benign,1.0,True
+13bf2a5c039be111,6,Botnet,Botnet,Botnet,1.0,True
+13cac108db971681,6,Botnet,Botnet,Botnet,1.0,True
+147a135d67118543,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+1499d806e2c2797e,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+15167755b10b2586,2,DDoS,DDoS,DDoS,0.6196445683945682,True
+15842af6c56a1cd7,1,DoS Hulk,DoS,DDoS,0.5030652686738214,False
+15b57b5a13906e67,0,BENIGN,Benign,Benign,1.0,True
+15f91ed0ac08ce16,1,DoS Hulk,DoS,DoS,0.8577932946682948,True
+1650e46a5f2dbb78,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+16942d770299e2d0,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+16ce22f5d181f2a6,0,BENIGN,Benign,Benign,1.0,True
+16e6f8a1c6ef7ec7,2,DDoS,DDoS,DDoS,0.913358861855379,True
+1729719251cac369,0,BENIGN,Benign,Benign,0.925,True
+174347cc8d26964c,2,DDoS,DDoS,DDoS,1.0,True
+1799ab11f73c6d06,0,BENIGN,Benign,Benign,0.975,True
+17f48cc943af7e18,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+18873b043856670c,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+1993e56ddfeb3276,1,DoS GoldenEye,DoS,DDoS,0.9345478030955969,False
+1ab8bdb788e56303,0,BENIGN,Benign,Benign,0.6,True
+1ae133c2132d9910,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+1afcb56828676343,3,Portscan,Port scanning,Port scanning,1.0,True
+1b1e3908f807057b,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+1b3f952df2716530,2,DDoS,DDoS,DDoS,0.8136550024050019,True
+1bcd1e987efb365b,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+1be6d3a5dc52ee28,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+1bef9001ad187859,1,DoS Hulk,DoS,DDoS,0.6196445683945682,False
+1c4711161f8431eb,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+1c47b5b164a6f089,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+1c66ce509efcbc6c,1,DoS Hulk,DoS,DoS,1.0,True
+1ca9aaf5c0fb6429,0,BENIGN,Benign,Benign,1.0,True
+1d64f24e525c9bf9,0,BENIGN,Benign,Benign,0.975,True
+1d7a5a7b897994c6,2,DDoS,DDoS,DDoS,0.6196445683945682,True
+1e73ed3be73c323b,2,DDoS,DDoS,DoS,0.49930555555555556,False
+2010877ece6272b3,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+2018d64df5cb8e32,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+2031b710ab8c2ffd,1,DoS Hulk,DoS,DoS,0.9650198412698414,True
+20ebf47fa9bf2d6a,2,DDoS,DDoS,DDoS,0.5030652686738214,True
+20efdf486beefc5c,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+20f29d0caec314f8,1,DoS Slowloris,DoS,Benign,0.9666666666666667,False
+212e4f3bef731275,2,DDoS,DDoS,DDoS,0.5030652686738214,True
+21473d27d100721e,0,BENIGN,Benign,Benign,0.8833333333333333,True
+21705db3e9e05378,0,BENIGN,Benign,Benign,0.9916666666666667,True
+21de765c068e28ef,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+21e24728289e09c9,0,BENIGN,Benign,Benign,0.65,True
+222694d9ddc4f0ad,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+22865ed67389e8e0,0,BENIGN,Benign,Benign,0.9916666666666667,True
+22ae53ff51c18111,2,DDoS,DDoS,DDoS,0.8136550024050019,True
+2318ae557ce80563,1,DoS Hulk,DoS,DDoS,0.5807050071388307,False
+23f83644f5e95295,2,DDoS,DDoS,DDoS,0.8136550024050019,True
+240af18a49c3b50a,0,BENIGN,Benign,Benign,1.0,True
+242bc2f1a0634a9d,2,DDoS,DDoS,DDoS,0.5030652686738214,True
+24450347b387ed36,0,BENIGN,Benign,Benign,0.9916666666666667,True
+24b7a79e1bdd31da,1,DoS Hulk,DoS,DoS,0.9916666666666667,True
+24fa54fb67f42ce0,4,SSH-Patator,SSH brute force,SSH brute force,0.9416666666666667,True
+252549b09e266104,0,BENIGN,Benign,Benign,1.0,True
+253b2c638804383b,2,DDoS,DDoS,DDoS,1.0,True
+2571b4a87d195cc8,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+263afa22cb5e788e,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+266d89aaff3e4736,1,DoS Hulk,DoS,DDoS,0.5030652686738214,False
+269b3b0e881bf67a,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+26ce9cfe78828096,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+271208f52563f5b9,2,DDoS,DDoS,DDoS,1.0,True
+27463a91b2f5b1d8,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+27b2e8d1fd2afdd6,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+27c5ef640852e447,0,BENIGN,Benign,Benign,0.5916666666666667,True
+2886408785536e6b,0,BENIGN,Benign,Benign,1.0,True
+28ab11500b1bf13c,4,SSH-Patator,SSH brute force,SSH brute force,0.9416666666666667,True
+29b7e4c75ac4c720,1,DoS Hulk,DoS,DoS,0.8619724556489263,True
+29d9093648287abf,2,DDoS,DDoS,DDoS,0.6361111111111112,True
+2a614eba0ab9be12,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+2bca1d94e427b0e5,1,DoS Hulk,DoS,DoS,0.9916666666666667,True
+2cfbb34aa66fdc08,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+2d303ba977e4ff48,0,BENIGN,Benign,Benign,0.9916666666666667,True
+2dc54d673f8841b2,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+2ecf3f3d2e7fddb8,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+2f6e5b8f3b157712,1,DoS Hulk,DoS,DDoS,0.6078347347097346,False
+2fb704719462210e,0,BENIGN,Benign,Benign,0.7583333333333333,True
+2fefff60b501b086,2,DDoS,DDoS,DDoS,0.6196445683945682,True
+30b466f470b7c83c,1,DoS Hulk,DoS,DoS,1.0,True
+30ff0c39fb992f3e,1,DoS Hulk,DoS,DDoS,0.6196445683945682,False
+310f9ae8e57d5c24,4,SSH-Patator,SSH brute force,SSH brute force,0.975,True
+326b6b4c9c01569e,0,BENIGN,Benign,Port scanning,0.625,False
+32d15b0a4a8db507,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+32e07f4d795a6c96,0,BENIGN,Benign,Benign,1.0,True
+32e84a475342180b,0,BENIGN,Benign,HTTP/Web brute force,0.5083333333333333,False
+355667f67b9297c3,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+35f78a523bd67cc9,2,DDoS,DDoS,DDoS,0.8651943195693191,True
+368f24415330fd31,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+36d921b3a6d249c7,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+36e9d9a9f39ba9eb,1,DoS Hulk,DoS,DoS,0.9916666666666667,True
+37e665e6af66711d,3,Portscan,Port scanning,DDoS,0.7550984509556489,False
+384af40d91f7c87b,3,Portscan,Port scanning,Port scanning,1.0,True
+385ede98cd373422,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+39c1c70dba9443da,0,BENIGN,Benign,Benign,0.5666666666666667,True
+3a07d7a0ec95c708,1,DoS Hulk,DoS,DoS,0.8393253968253969,True
+3b19f6b24a9fedef,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+3b95bd7040767fcd,1,DoS Hulk,DoS,DDoS,0.913358861855379,False
+3bd71ad1115645c3,0,BENIGN,Benign,Benign,1.0,True
+3c3498b33b8d88e1,3,Portscan,Port scanning,Port scanning,1.0,True
+3cb430519d70b7d3,2,DDoS,DDoS,DDoS,0.6361111111111112,True
+3d11fc35f8116e27,0,BENIGN,Benign,Benign,0.975,True
+3e5693a0297b4354,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+3e59ac59519cb227,1,DoS Hulk,DoS,DDoS,0.6196445683945682,False
+3e651b0b339422ee,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+3f3ae186c4b01bf2,4,SSH-Patator,SSH brute force,SSH brute force,0.9416666666666667,True
+3f8d221fc93c0dd8,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+41f057d520a957b8,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+41f803c8b7760292,0,BENIGN,Benign,Benign,1.0,True
+4221748c12c396e1,1,DoS Hulk,DoS,DoS,0.9916666666666667,True
+43bbd1cce79d1684,2,DDoS,DDoS,DDoS,0.9084775192128133,True
+4492659c2c7e3086,0,BENIGN,Benign,Benign,0.95,True
+44a35647ca3362c6,1,DoS GoldenEye,DoS,DDoS,0.9084775192128133,False
+44ec6fe0ee060a86,0,BENIGN,Benign,Benign,0.975,True
+4501cd26baa6a5b1,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+451dc15058a4057c,3,Portscan,Port scanning,Port scanning,1.0,True
+463721edc2f1dcfa,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+46781324ac3433c3,2,DDoS,DDoS,DDoS,0.5030652686738214,True
+46b94a5959b26899,1,DoS Hulk,DoS,DoS,0.6972414078296433,True
+46e4652f7b28c40e,0,BENIGN,Benign,Benign,1.0,True
+471809654ca5512b,1,DoS Hulk,DoS,DDoS,0.8651943195693191,False
+47d473c743ec317b,0,BENIGN,Benign,Benign,0.6583333333333333,True
+47f124f27b7c3585,2,DDoS,DDoS,DDoS,0.9423933394105608,True
+48002932f4f7360e,6,Botnet,Botnet,Botnet,1.0,True
+4834ffbf0fc93026,0,BENIGN,Benign,Benign,1.0,True
+4981246bbd52a2df,1,DoS Hulk,DoS,DoS,0.9370246175393234,True
+49925bd2de1b2068,1,DoS Hulk,DoS,DoS,1.0,True
+499b8c277fb25df1,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+49d2f32ac33ff0b6,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+49e2bc0256ef1b3c,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+4a216fa17796590f,0,BENIGN,Benign,Benign,1.0,True
+4a2b5365e027acf2,2,DDoS,DDoS,DDoS,1.0,True
+4aae003ea56d5e36,0,BENIGN,Benign,Benign,1.0,True
+4b078fff9c60a703,1,DoS Hulk,DoS,DoS,1.0,True
+4b2b57421241a2fd,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+4b2fb8960d7bdd1f,0,BENIGN,Benign,Benign,0.9416666666666667,True
+4bc32a9932e91ff9,1,DoS Hulk,DoS,DDoS,0.6361111111111112,False
+4c2e16bffb03b896,1,DoS Hulk,DoS,DoS,0.9689592352092353,True
+4c713d32769d2c42,0,BENIGN,Benign,Benign,0.95,True
+4c8bf66f4512d4c4,2,DDoS,DDoS,DDoS,0.6361111111111112,True
+4d05aed36b4d9689,0,BENIGN,Benign,Benign,0.9833333333333333,True
+4d0d1c0ef20ad225,2,DDoS,DDoS,DDoS,1.0,True
+4d3bd48ac184b047,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+4dcebfdaaca6acc4,0,BENIGN,Benign,Port scanning,0.5416666666666666,False
+4dff3b35ef2b4e6e,2,DDoS,DDoS,DDoS,0.913358861855379,True
+4e5c83061c41f666,1,DoS Hulk,DoS,DoS,0.9366071428571429,True
+4edb1ce17c4baa89,0,BENIGN,Benign,Benign,1.0,True
+4ee1fbe5314d5998,1,DoS Hulk,DoS,DoS,0.6407448107448108,True
+4f1a73b3d7b209e4,0,BENIGN,Benign,Benign,1.0,True
+4f1ff9225cc22080,0,BENIGN,Benign,Benign,1.0,True
+4f5770b9bf86bb4c,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+4f84f3caac4a8b51,1,DoS Hulk,DoS,DoS,1.0,True
+4f853b8be098c883,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+50af5a67bbe6bc44,0,BENIGN,Benign,Benign,1.0,True
+50c9e0f32c55e351,2,DDoS,DDoS,DDoS,0.913358861855379,True
+51285a7d262e4f5f,1,DoS Hulk,DoS,DoS,0.9650198412698414,True
+51ba425b8a47087f,2,DDoS,DDoS,DDoS,1.0,True
+530b7573fe510941,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+531b4b0bc6d6a937,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+53a4b0e7175c4cc5,2,DDoS,DDoS,DDoS,0.8651943195693191,True
+53ef2fc059890f1c,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+54d6c0312dbdce19,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+54e5b5cb601e08ad,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+54fb472ec05f7545,0,BENIGN,Benign,Benign,1.0,True
+55315b864650c137,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+56ac59c736abbcd2,1,DoS Hulk,DoS,DDoS,0.5030652686738214,False
+5782f45ee0da070b,0,BENIGN,Benign,Benign,0.9916666666666667,True
+582446e45be77139,0,BENIGN,Benign,Benign,0.925,True
+58318dba28b8cf59,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+588b1da97053541a,0,BENIGN,Benign,Benign,1.0,True
+58be354c4de46978,2,DDoS,DDoS,DDoS,1.0,True
+59117199ea77e4c4,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+5945226e2295d1f7,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+59598bc5aaab3ab4,1,DoS Hulk,DoS,DoS,0.7947160610860301,True
+596b18517201665c,0,BENIGN,Benign,Benign,0.9916666666666667,True
+598712e53495a942,6,Botnet,Botnet,Botnet,1.0,True
+59b5a1f964d61dbc,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+5a97d9915d532113,2,DDoS,DDoS,DDoS,0.913358861855379,True
+5a9a88740a15a1ee,0,BENIGN,Benign,Benign,0.9333333333333333,True
+5abb14b60cc9266a,1,DoS Hulk,DoS,DoS,0.9824999999999999,True
+5b0a556d0d45fa61,0,BENIGN,Benign,Benign,1.0,True
+5b1b371b1c3ccd00,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+5b7d7f4fe54cfbef,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+5be6e4991eccf467,2,DDoS,DDoS,DDoS,0.8136550024050019,True
+5ccf6c77da81262e,2,DDoS,DDoS,DDoS,0.913358861855379,True
+5dd17c8ed1fe0dc6,1,DoS Hulk,DoS,DoS,1.0,True
+5de1978ada6ae5c3,1,DoS Slowloris,DoS,Port scanning,0.525,False
+5ee35d75b3b5d527,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+5f0961d1e97a6dde,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+601a637828704734,0,BENIGN,Benign,Benign,1.0,True
+60a22620f0de8c5c,1,DoS Hulk,DoS,DoS,1.0,True
+61b1dced23bb2d63,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+6310ab17a1d65cff,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+63d85d3b9b15a91f,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+66945ceb9339fdd6,1,DoS Hulk,DoS,DoS,1.0,True
+66a2b81873f3cbfc,0,BENIGN,Benign,Benign,0.9916666666666667,True
+686fb05336a38231,3,Portscan,Port scanning,Port scanning,1.0,True
+693cf7d2baba9995,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+6a03a2ce315dfce4,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+6bf15fe45fd3f2bf,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+6bf89fd8d50444dc,0,BENIGN,Benign,Benign,1.0,True
+6c5180e12e6e399a,1,DoS Hulk,DoS,DoS,0.9824999999999999,True
+6e1bd76b5cd5a1bb,1,DoS Hulk,DoS,DoS,0.5916254184268891,True
+6eb215230b7ccbd1,0,BENIGN,Benign,Port scanning,0.6,False
+6ed2365f3f23d290,2,DDoS,DDoS,DDoS,0.913358861855379,True
+6fc266510e445992,1,DoS Hulk,DoS,DoS,0.9916666666666667,True
+702df220a3b376f6,1,DoS Hulk,DoS,DDoS,0.6756649087425014,False
+70b06a827913a6cd,0,BENIGN,Benign,Benign,0.9916666666666667,True
+70bcae130810da3f,0,BENIGN,Benign,Benign,0.8166666666666667,True
+712256bc0ea7ea62,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+718307c0804b7ad5,2,DDoS,DDoS,DDoS,0.5030652686738214,True
+71974da91424bb75,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+726e0492f12655db,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+731e231dd24e762e,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+7364f6d526018396,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+73817fb8cd756bb6,1,DoS Hulk,DoS,DoS,0.5654437229437229,True
+7395bb55e7b1d565,1,DoS Hulk,DoS,DoS,1.0,True
+73b24c4b60d0edf7,0,BENIGN,Benign,Benign,1.0,True
+73bab2c909b8f40a,0,BENIGN,Benign,Benign,1.0,True
+744ca7b386068873,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+745a8e555bb1a562,2,DDoS,DDoS,DDoS,1.0,True
+74e528a915858a09,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+76bc37178d94af1c,2,DDoS,DDoS,DDoS,0.913358861855379,True
+76dc9ca3286b73ed,2,DDoS,DDoS,DDoS,0.8123917748917744,True
+76fe655655fb37f1,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+77e1cc1bb4659462,0,BENIGN,Benign,HTTP/Web brute force,0.375,False
+7801e486b79718e2,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+795cb5f97ff4059c,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+7a45680bfb9e8735,1,DoS Hulk,DoS,DDoS,0.5030652686738214,False
+7b0a48bc0eaf46ef,0,BENIGN,Benign,Benign,1.0,True
+7b223304402dddae,2,DDoS,DDoS,DDoS,0.913358861855379,True
+7caa5d289e4f6151,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+7db039f035500709,2,DDoS,DDoS,DDoS,0.913358861855379,True
+7de824b56595ff40,1,DoS Hulk,DoS,DoS,1.0,True
+7e41dd5a187dcdcf,0,BENIGN,Benign,Benign,0.9916666666666667,True
+7e618428f0ae65f6,1,DoS Hulk,DoS,DoS,0.9072420634920635,True
+7e61d93533c900db,0,BENIGN,Benign,Benign,1.0,True
+8005d54f2d540deb,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+803c7552fb913359,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+808efc6846d4c950,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+80b9b841a6404a8d,0,BENIGN,Benign,Benign,1.0,True
+81466c154231e331,1,DoS Hulk,DoS,DDoS,0.8675025305075611,False
+815df82d45ab3238,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+824846fbabe6f3b0,0,BENIGN,Benign,Benign,0.875,True
+8267f53adb39c353,1,DoS Hulk,DoS,DoS,1.0,True
+831732b05c993efd,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+834cb4c38295a949,0,BENIGN,Benign,Benign,0.9833333333333333,True
+8499f1abb4005446,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+8564cabeb3238640,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+85a0d97210eaf4d3,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+89304a9e8ee08893,1,DoS Hulk,DoS,DoS,0.9689592352092353,True
+89c28f725f1375e4,2,DDoS,DDoS,DDoS,1.0,True
+8ac8de6db9bdb579,0,BENIGN,Benign,Benign,1.0,True
+8b404f219ab82efd,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+8bb9d50a93cbbd43,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+8bc25e1b25ac0df9,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+8d1eb53b6cb3f36f,2,DDoS,DDoS,DDoS,0.8136550024050019,True
+8d2f3329f5f8c4bc,1,DoS Hulk,DoS,DoS,1.0,True
+8e168672f317047d,2,DDoS,DDoS,DDoS,0.836320063271495,True
+8e3cc4f2cf45261e,2,DDoS,DDoS,DoS,0.5187499999999999,False
+8e7fe6109ec8694f,1,DoS Hulk,DoS,DoS,1.0,True
+8e91c0eee33ab8a8,1,DoS Hulk,DoS,DoS,1.0,True
+8ed30087f5431c0b,0,BENIGN,Benign,Benign,1.0,True
+908be3f9f2afd6b9,2,DDoS,DDoS,DDoS,0.913358861855379,True
+90c88b00621ce2e7,0,BENIGN,Benign,Benign,0.975,True
+90e6ab0bcd95f2c8,0,BENIGN,Benign,Benign,0.9666666666666667,True
+912272527b6ffb13,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+91735bc37d8017b9,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+91cfc9dda20819e1,1,DoS Hulk,DoS,DoS,0.7947160610860301,True
+91fa0b8aabbb7e1a,7,Web Attack - Brute Force,HTTP/Web brute force,HTTP/Web brute force,1.0,True
+928bc016d58cd131,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+92e5cdfe214f5cfe,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+93099a8676b6486e,0,BENIGN,Benign,Benign,1.0,True
+93e96bb793a43f62,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+95b88b759087e617,3,Portscan,Port scanning,Port scanning,0.6333333333333333,True
+9613c79bf534688a,3,Portscan,Port scanning,Port scanning,1.0,True
+97d00bd8ba52dd1a,3,Portscan,Port scanning,Port scanning,1.0,True
+985d173a6366822f,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+9a0f89a01ae1693f,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+9a55d52000e94e66,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+9af908a20caec45d,2,DDoS,DDoS,DDoS,0.8651943195693191,True
+9c0a94a184c907de,2,DDoS,DDoS,DDoS,0.913358861855379,True
+9c49a20f6531e35c,0,BENIGN,Benign,Benign,0.7666666666666667,True
+9cdb9866d79398c8,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+9d1b9c6775da1304,1,DoS Hulk,DoS,DoS,0.8577932946682948,True
+9d5adfd70f9a3901,1,DoS Slowhttptest,DoS,Port scanning,1.0,False
+9d6cd661fcafc87f,1,DoS Hulk,DoS,DDoS,0.8123917748917744,False
+9d7c40bb98380d82,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+9dfab070f5a2eed8,0,BENIGN,Benign,Benign,0.5916666666666667,True
+9e2e11726760c8f9,0,BENIGN,Benign,Benign,1.0,True
+9e6b1053bd3a22e9,1,DoS Hulk,DoS,DDoS,0.5030652686738214,False
+9eb30ca91ba3d641,0,BENIGN,Benign,Benign,1.0,True
+9f237aafcb7704cf,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+9fb00ba4f6f0ea76,0,BENIGN,Benign,Benign,0.5916666666666667,True
+a12f3ffab835c823,2,DDoS,DDoS,DDoS,0.913358861855379,True
+a3306c88e7af548e,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+a427570be8d47817,0,BENIGN,Benign,Benign,0.9583333333333334,True
+a8c9382f13d4dc37,6,Botnet,Botnet,Botnet,1.0,True
+a9c2d09a8b582b90,3,Portscan,Port scanning,Port scanning,1.0,True
+ac9a39c48fdc00ba,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+ad384f14e8339ad7,3,Portscan,Port scanning,Port scanning,1.0,True
+ade594142ac529b1,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+b02fbbd1772d6213,1,DoS Hulk,DoS,DoS,0.9824999999999999,True
+b05004f05807d72c,0,BENIGN,Benign,Benign,0.9916666666666667,True
+b0705b6d5ae597ac,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+b0be88b8d6598ce2,2,DDoS,DDoS,DDoS,1.0,True
+b0e6608f6e94d98f,6,Botnet,Botnet,Botnet,1.0,True
+b1c721c5ae828000,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+b2de44b30769b045,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+b3060e028aa0c236,2,DDoS,DDoS,DDoS,1.0,True
+b354e93535399cbc,2,DDoS,DDoS,DoS,0.5187499999999999,False
+b357e12c296a0f01,0,BENIGN,Benign,Benign,0.975,True
+b3f90cef003fbecc,4,SSH-Patator,SSH brute force,SSH brute force,0.9416666666666667,True
+b48cebc8b2841b16,2,DDoS,DDoS,DDoS,0.8651943195693191,True
+b4b8eb888edd0412,0,BENIGN,Benign,Benign,1.0,True
+b52969c2350c4d33,0,BENIGN,Benign,Benign,1.0,True
+b574f5fe43660d29,0,BENIGN,Benign,Port scanning,0.625,False
+b5aa74f6180dbe70,1,DoS Hulk,DoS,DoS,0.6972414078296433,True
+b687b607940d39c6,2,DDoS,DDoS,DDoS,0.8816155603655602,True
+b756b1b4d0d78384,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+b782175686da4cbe,0,BENIGN,Benign,Benign,0.9,True
+b813651f0c3269f5,1,DoS Hulk,DoS,DDoS,0.5897958754208754,False
+b87e39d5b77dd684,1,DoS Hulk,DoS,DoS,1.0,True
+b89dad1ef59474bc,1,DoS Slowloris,DoS,Port scanning,0.6083333333333333,False
+b90a24b88adf1981,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+b9b99a6af3c7523d,2,DDoS,DDoS,DDoS,1.0,True
+b9e26b77ac7ab7ab,1,DoS Slowloris,DoS,Port scanning,0.525,False
+ba45b59a792049c6,0,BENIGN,Benign,Benign,0.9583333333333334,True
+bb22cc54a634b8ac,1,DoS Hulk,DoS,DDoS,0.8136550024050019,False
+bb741d6e489b6a06,3,Portscan,Port scanning,Port scanning,1.0,True
+bc44fad26971bc74,2,DDoS,DDoS,DDoS,0.5030652686738214,True
+bc916490bfaacafa,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+bd8fdc425b026ea0,0,BENIGN,Benign,Port scanning,0.5583333333333333,False
+bde661f4e849add4,3,Portscan,Port scanning,Port scanning,1.0,True
+be6019dd6b292414,2,DDoS,DDoS,DDoS,0.6361111111111112,True
+be7c567773a9fdea,1,DoS Hulk,DoS,DoS,1.0,True
+be849f0369f4466f,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+bf05c722d378c8d7,0,BENIGN,Benign,Benign,0.975,True
+bf2b3e3e0acd35a7,1,DoS Hulk,DoS,DoS,0.9873015873015873,True
+bf79ae416d536bca,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+bf89364722be8564,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+bf8c0dd6b80851bf,1,DoS Hulk,DoS,DoS,0.8577932946682948,True
+bfc37b021fcfa082,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+bff951436029aa4c,0,BENIGN,Benign,Benign,1.0,True
+c11ce00da19a900d,0,BENIGN,Benign,Benign,0.9666666666666667,True
+c230d56893226911,1,DoS Hulk,DoS,DoS,0.9650198412698414,True
+c2a61f93be44a4b1,0,BENIGN,Benign,Benign,0.9333333333333333,True
+c2b0ff5563fcd9ef,0,BENIGN,Benign,Benign,1.0,True
+c329591d2ff79189,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+c3318f0f630c4984,1,DoS Hulk,DoS,DDoS,0.5030652686738214,False
+c37664f0fdd6c51f,3,Portscan,Port scanning,Port scanning,1.0,True
+c419d7ffe346bb07,3,Portscan,Port scanning,Port scanning,1.0,True
+c5ab5299ce962218,2,DDoS,DDoS,DDoS,1.0,True
+c5bff772a57b0f1c,4,SSH-Patator,SSH brute force,SSH brute force,0.9916666666666667,True
+c7be28fc44fe25ad,2,DDoS,DDoS,DDoS,0.6196445683945682,True
+c82ed78952860b91,1,DoS Hulk,DoS,DDoS,0.6361111111111112,False
+c8ad5e3a4a7ae3d9,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+c8ad64826b19106f,6,Botnet,Botnet,Botnet,1.0,True
+c9d22ebae575f4a9,1,DoS Hulk,DoS,DoS,0.9650198412698414,True
+ca6df0d58e69b812,2,DDoS,DDoS,DDoS,0.8651943195693191,True
+ca7777327e02e129,0,BENIGN,Benign,Benign,1.0,True
+cb01486f77b5bc6d,1,DoS Hulk,DoS,DDoS,0.913358861855379,False
+cb7d5e1719347b3c,0,BENIGN,Benign,Benign,0.85,True
+cd4feaf32b16ff76,0,BENIGN,Benign,Benign,1.0,True
+ce268ec983f9b406,6,Botnet,Botnet,Botnet,0.9916666666666667,True
+ce6b44dfa1adf179,6,Botnet,Botnet,Botnet,1.0,True
+cf19cdb73798298e,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+cfb325c553a7c6f3,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+d0269226dcc08458,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+d1fcb594a89cced8,2,DDoS,DDoS,DDoS,0.913358861855379,True
+d23ab3a1f339f1eb,2,DDoS,DDoS,DDoS,1.0,True
+d240aeb4bfc2a9e7,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+d2ea8878910ead5e,0,BENIGN,Benign,Port scanning,0.9833333333333333,False
+d2ecd16874d662db,1,DoS Hulk,DoS,DoS,1.0,True
+d30ff594821d0b89,2,DDoS,DDoS,DDoS,0.5030652686738214,True
+d332e239c0d576f7,3,Portscan,Port scanning,Port scanning,1.0,True
+d390da4ff292bf4d,1,DoS Hulk,DoS,DoS,0.9833333333333333,True
+d494306b2d007d3d,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+d4d5803ad1921ecd,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+d4dd845c039bf2bf,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+d51df2799ecef41a,4,SSH-Patator,SSH brute force,SSH brute force,0.9916666666666667,True
+d530946b02a7612c,1,DoS Hulk,DoS,DDoS,0.5926097690435926,False
+d56dfbc7cad021c9,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+d596ea98c9d4d690,3,Portscan,Port scanning,Port scanning,1.0,True
+d597075b47955b32,0,BENIGN,Benign,Benign,1.0,True
+d5b0dac12a19797c,1,DoS Hulk,DoS,DoS,0.7820833333333332,True
+d61684416f3abb70,2,DDoS,DDoS,DDoS,0.913358861855379,True
+d61c35b4bb6c0100,0,BENIGN,Benign,Benign,1.0,True
+d646606f00eeb7d4,1,DoS Hulk,DoS,DDoS,0.5030652686738214,False
+d695e2f4681f49c8,0,BENIGN,Benign,Benign,0.925,True
+d6a9a2bef678b92e,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+d7d90d9162c69b98,0,BENIGN,Benign,Benign,0.9666666666666667,True
+d814407ad1841ef6,1,DoS Hulk,DoS,DDoS,0.6196445683945682,False
+d81eedad24643aa6,0,BENIGN,Benign,HTTP/Web brute force,0.6583333333333333,False
+d8e64082477c603a,1,DoS GoldenEye,DoS,DDoS,0.9084775192128133,False
+d8e9c656d763554b,2,DDoS,DDoS,DDoS,0.913358861855379,True
+d93237e56d911248,2,DDoS,DDoS,DDoS,0.9666666666666667,True
+d98df8d3a7cc1d61,0,BENIGN,Benign,Benign,0.9916666666666667,True
+d9d0f60126309be4,4,SSH-Patator,SSH brute force,SSH brute force,0.8166666666666667,True
+da9b4cb33fe7c180,6,Botnet,Botnet,Botnet,1.0,True
+dbc258921e53db4e,0,BENIGN,Benign,Benign,1.0,True
+dc3b27e654d183d9,0,BENIGN,Benign,HTTP/Web brute force,0.525,False
+dc4cea8e89ba61f6,2,DDoS,DDoS,DDoS,0.6361111111111112,True
+dc65db1bdea47248,1,DoS Hulk,DoS,DDoS,0.7550984509556489,False
+df23fad5a836d1bd,0,BENIGN,Benign,Benign,0.9916666666666667,True
+e1987260fb7aee3c,2,DDoS,DDoS,DDoS,0.8651943195693191,True
+e2b07f007b0a5889,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+e303a0b64dd71a21,1,DoS Hulk,DoS,DoS,1.0,True
+e320dededa662f6b,4,SSH-Patator,SSH brute force,SSH brute force,0.9916666666666667,True
+e3976ad82c160bc3,2,DDoS,DDoS,DDoS,0.913358861855379,True
+e54f42437ea74c55,1,DoS Hulk,DoS,DoS,1.0,True
+e575e3c47b34f0c4,0,BENIGN,Benign,Benign,1.0,True
+e6420e5b6698ba30,4,SSH-Patator,SSH brute force,SSH brute force,0.9,True
+e65496a1b2c120c7,0,BENIGN,Benign,Benign,0.925,True
+e6606969b66fb1d8,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+e689845a73fcaea7,3,Portscan,Port scanning,Port scanning,1.0,True
+e71a7cb536cc6b67,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+e7e01cad10d640a2,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+e83cdc2205a9bddf,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+e83deca163d3079a,6,Botnet,Botnet,Botnet,1.0,True
+e99730b19d3b4ebd,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+ea8f5e89ac84f66b,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+eaeef9ab3c6902a8,2,DDoS,DDoS,DDoS,0.8136550024050019,True
+eaef2d6295dc2560,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+eb4b8377b46dcea9,0,BENIGN,Benign,Benign,0.4583333333333333,True
+eb51704641a19b45,1,DoS Hulk,DoS,DoS,0.8005555555555556,True
+ec1688bbf44c30e8,2,DDoS,DDoS,DDoS,1.0,True
+ec38089808fc4c89,0,BENIGN,Benign,Benign,0.7833333333333333,True
+ececea3ffa84f701,2,DDoS,DDoS,DDoS,0.913358861855379,True
+ed3b864d7aed123a,0,BENIGN,Benign,Benign,1.0,True
+edbcc937113bddc5,1,DoS Hulk,DoS,DoS,1.0,True
+edc561eac23b64c9,3,Portscan,Port scanning,Port scanning,1.0,True
+ee0d2879b84eaf0c,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+ee94fe5ee7fe8fc7,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+ef0f8b845be24ee4,1,DoS Hulk,DoS,DoS,0.9873015873015873,True
+ef1bdc5a1d551ffc,0,BENIGN,Benign,Benign,0.9916666666666667,True
+efc33031fc596d1c,1,DoS Hulk,DoS,DDoS,0.913358861855379,False
+f00cd072fcb0fc50,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+f04ebb1b2be8d50c,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+f0b2cd54dfbe9ebb,2,DDoS,DDoS,DDoS,0.8651943195693191,True
+f0bbfcc455b2e57e,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+f2ba62e1395f6c97,0,BENIGN,Benign,Benign,1.0,True
+f34aaec0f9055136,1,DoS Hulk,DoS,DoS,0.8147377391127393,True
+f355997ca4307a41,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+f522d2c767a4119a,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+f6426274aa39f01d,2,DDoS,DDoS,DDoS,0.5030652686738214,True
+f6903b01ecdff8a1,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+f79a4aebe403bb3c,1,DoS Hulk,DoS,DoS,1.0,True
+f7f01c6a7d610dd4,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+f867cd88f2ff4f55,0,BENIGN,Benign,Benign,0.5916666666666667,True
+f87936d616a0b840,1,DoS Hulk,DoS,DDoS,0.5030652686738214,False
+f9029edbd0337f6a,0,BENIGN,Benign,Port scanning,0.5,False
+f96a4361c2ef430d,3,Portscan,Port scanning,Port scanning,1.0,True
+fa7eb4ce9fe83f66,0,BENIGN,Benign,Benign,0.9166666666666666,True
+faba6143d7f80d33,1,DoS Hulk,DoS,DDoS,0.825,False
+fae7c7270a9d8d28,2,DDoS,DDoS,DDoS,0.7550984509556489,True
+fbccbbdcfbf053e0,0,BENIGN,Benign,Benign,1.0,True
+fc1253d01ad4a1c6,1,DoS Hulk,DoS,DoS,0.8147377391127393,True
+fc2e1d900ff0f0df,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True
+fca3d7c36b83c011,2,DDoS,DDoS,DDoS,0.8136550024050019,True
+fe7af6a0e146cc62,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+febe068f0b1e3d28,2,DDoS,DDoS,DDoS,0.8651943195693191,True
+fed6ba1e1ebba619,1,DoS Hulk,DoS,DoS,1.0,True
+fedf685886672f1e,5,FTP-Patator,FTP brute force,FTP brute force,1.0,True
+fee735589ed56335,0,BENIGN,Benign,Benign,0.975,True
+ffcac3de3cad76fe,4,SSH-Patator,SSH brute force,SSH brute force,1.0,True

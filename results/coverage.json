@@ -1,0 +1,1916 @@
+[
+  {
+    "class_id": 0,
+    "name": "Benign",
+    "description": "Normal background network flows.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "BENIGN"
+    ],
+    "observed_labels": [
+      "BENIGN"
+    ],
+    "retained_records": 7998,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Trained and evaluated",
+    "implementation": "Adapter available",
+    "training_status": "Trained",
+    "evaluation_status": "Evaluated",
+    "verified_models": [
+      "Hybrid QNN",
+      "QSVM",
+      "Random Forest",
+      "VQC"
+    ],
+    "evaluations": [
+      {
+        "model_id": "29a3d690d8454957a274be54578eef91",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Benign",
+        "training_rows": 159,
+        "test_rows": 123,
+        "correct": 116,
+        "category_recall": 0.943089430894309,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "59886d32f3774db78cd64969e318548f",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Benign",
+        "training_rows": 159,
+        "test_rows": 123,
+        "correct": 91,
+        "category_recall": 0.7398373983739838,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "789e8121017a42b7b06b2f97c487e45f",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Benign",
+        "training_rows": 62,
+        "test_rows": 123,
+        "correct": 111,
+        "category_recall": 0.9024390243902439,
+        "class_precision": 0.9910714285714286,
+        "class_f1": 0.9446808510638298,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "7e56818f34a34b15afb40631b75f529a",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Benign",
+        "training_rows": 159,
+        "test_rows": 123,
+        "correct": 98,
+        "category_recall": 0.7967479674796748,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "810a16e6ac9c4e878c34381461a82486",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Benign",
+        "training_rows": 62,
+        "test_rows": 123,
+        "correct": 95,
+        "category_recall": 0.7723577235772358,
+        "class_precision": 0.9895833333333334,
+        "class_f1": 0.867579908675799,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "a20b07337aa74846ba9106c8d777c9a8",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Benign",
+        "training_rows": 62,
+        "test_rows": 123,
+        "correct": 94,
+        "category_recall": 0.7642276422764228,
+        "class_precision": 0.9894736842105263,
+        "class_f1": 0.8623853211009175,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "d1058feb72f745d1b9bd36b556b6f73e",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Benign",
+        "training_rows": 159,
+        "test_rows": 123,
+        "correct": 110,
+        "category_recall": 0.8943089430894309,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "ffb05210dfc049a094f26b0b1f309610",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Benign",
+        "training_rows": 62,
+        "test_rows": 123,
+        "correct": 118,
+        "category_recall": 0.959349593495935,
+        "class_precision": 0.9516129032258065,
+        "class_f1": 0.9554655870445344,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      }
+    ],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 1,
+    "name": "DoS",
+    "description": "Service disruption from one source.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "DoS Hulk",
+      "DoS GoldenEye",
+      "DoS slowloris",
+      "DoS Slowhttptest"
+    ],
+    "observed_labels": [
+      "DoS GoldenEye",
+      "DoS Hulk",
+      "DoS Slowhttptest",
+      "DoS Slowloris"
+    ],
+    "retained_records": 8000,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Trained and evaluated",
+    "implementation": "Adapter available",
+    "training_status": "Trained",
+    "evaluation_status": "Evaluated",
+    "verified_models": [
+      "Hybrid QNN",
+      "QSVM",
+      "Random Forest",
+      "VQC"
+    ],
+    "evaluations": [
+      {
+        "model_id": "29a3d690d8454957a274be54578eef91",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 123,
+        "correct": 119,
+        "category_recall": 0.967479674796748,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "59886d32f3774db78cd64969e318548f",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 123,
+        "correct": 120,
+        "category_recall": 0.975609756097561,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "789e8121017a42b7b06b2f97c487e45f",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "DoS",
+        "training_rows": 62,
+        "test_rows": 123,
+        "correct": 74,
+        "category_recall": 0.6016260162601627,
+        "class_precision": 0.961038961038961,
+        "class_f1": 0.74,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "7e56818f34a34b15afb40631b75f529a",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 123,
+        "correct": 110,
+        "category_recall": 0.8943089430894309,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "810a16e6ac9c4e878c34381461a82486",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "DoS",
+        "training_rows": 62,
+        "test_rows": 123,
+        "correct": 84,
+        "category_recall": 0.6829268292682927,
+        "class_precision": 0.7433628318584071,
+        "class_f1": 0.711864406779661,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "a20b07337aa74846ba9106c8d777c9a8",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "DoS",
+        "training_rows": 62,
+        "test_rows": 123,
+        "correct": 72,
+        "category_recall": 0.5853658536585366,
+        "class_precision": 0.7272727272727273,
+        "class_f1": 0.6486486486486487,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "d1058feb72f745d1b9bd36b556b6f73e",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 123,
+        "correct": 110,
+        "category_recall": 0.8943089430894309,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "ffb05210dfc049a094f26b0b1f309610",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "DoS",
+        "training_rows": 62,
+        "test_rows": 123,
+        "correct": 74,
+        "category_recall": 0.6016260162601627,
+        "class_precision": 0.8043478260869565,
+        "class_f1": 0.6883720930232559,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      }
+    ],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 2,
+    "name": "DDoS",
+    "description": "Distributed service disruption.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "DDoS"
+    ],
+    "observed_labels": [
+      "DDoS"
+    ],
+    "retained_records": 8000,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Trained and evaluated",
+    "implementation": "Adapter available",
+    "training_status": "Trained",
+    "evaluation_status": "Evaluated",
+    "verified_models": [
+      "Hybrid QNN",
+      "QSVM",
+      "Random Forest",
+      "VQC"
+    ],
+    "evaluations": [
+      {
+        "model_id": "29a3d690d8454957a274be54578eef91",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 122,
+        "correct": 122,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "59886d32f3774db78cd64969e318548f",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 122,
+        "correct": 122,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "789e8121017a42b7b06b2f97c487e45f",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "DDoS",
+        "training_rows": 61,
+        "test_rows": 122,
+        "correct": 119,
+        "category_recall": 0.9754098360655737,
+        "class_precision": 0.725609756097561,
+        "class_f1": 0.8321678321678322,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "7e56818f34a34b15afb40631b75f529a",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 122,
+        "correct": 122,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "810a16e6ac9c4e878c34381461a82486",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "DDoS",
+        "training_rows": 61,
+        "test_rows": 122,
+        "correct": 105,
+        "category_recall": 0.860655737704918,
+        "class_precision": 0.7394366197183099,
+        "class_f1": 0.7954545454545454,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "a20b07337aa74846ba9106c8d777c9a8",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "DDoS",
+        "training_rows": 61,
+        "test_rows": 122,
+        "correct": 104,
+        "category_recall": 0.8524590163934426,
+        "class_precision": 0.6753246753246753,
+        "class_f1": 0.7536231884057971,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "d1058feb72f745d1b9bd36b556b6f73e",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 122,
+        "correct": 122,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "ffb05210dfc049a094f26b0b1f309610",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "DDoS",
+        "training_rows": 61,
+        "test_rows": 122,
+        "correct": 105,
+        "category_recall": 0.860655737704918,
+        "class_precision": 0.7,
+        "class_f1": 0.7720588235294118,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      }
+    ],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 3,
+    "name": "Port scanning",
+    "description": "Probing for network services.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "PortScan"
+    ],
+    "observed_labels": [
+      "Portscan"
+    ],
+    "retained_records": 1449,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Trained and evaluated",
+    "implementation": "Adapter available",
+    "training_status": "Trained",
+    "evaluation_status": "Evaluated",
+    "verified_models": [
+      "Hybrid QNN",
+      "QSVM",
+      "Random Forest",
+      "VQC"
+    ],
+    "evaluations": [
+      {
+        "model_id": "29a3d690d8454957a274be54578eef91",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 23,
+        "correct": 23,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "59886d32f3774db78cd64969e318548f",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 23,
+        "correct": 23,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "789e8121017a42b7b06b2f97c487e45f",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Port scanning",
+        "training_rows": 61,
+        "test_rows": 23,
+        "correct": 22,
+        "category_recall": 0.9565217391304348,
+        "class_precision": 0.6470588235294118,
+        "class_f1": 0.7719298245614035,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "7e56818f34a34b15afb40631b75f529a",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 23,
+        "correct": 23,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "810a16e6ac9c4e878c34381461a82486",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Port scanning",
+        "training_rows": 61,
+        "test_rows": 23,
+        "correct": 22,
+        "category_recall": 0.9565217391304348,
+        "class_precision": 0.7096774193548387,
+        "class_f1": 0.8148148148148148,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "a20b07337aa74846ba9106c8d777c9a8",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Port scanning",
+        "training_rows": 61,
+        "test_rows": 23,
+        "correct": 20,
+        "category_recall": 0.8695652173913043,
+        "class_precision": 0.9090909090909091,
+        "class_f1": 0.8888888888888888,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "d1058feb72f745d1b9bd36b556b6f73e",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 23,
+        "correct": 23,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "ffb05210dfc049a094f26b0b1f309610",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Port scanning",
+        "training_rows": 61,
+        "test_rows": 23,
+        "correct": 20,
+        "category_recall": 0.8695652173913043,
+        "class_precision": 0.8333333333333334,
+        "class_f1": 0.851063829787234,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      }
+    ],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 4,
+    "name": "SSH brute force",
+    "description": "Repeated SSH login attempts.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "SSH-Patator"
+    ],
+    "observed_labels": [
+      "SSH-Patator"
+    ],
+    "retained_records": 2961,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Trained and evaluated",
+    "implementation": "Adapter available",
+    "training_status": "Trained",
+    "evaluation_status": "Evaluated",
+    "verified_models": [
+      "Hybrid QNN",
+      "QSVM",
+      "Random Forest",
+      "VQC"
+    ],
+    "evaluations": [
+      {
+        "model_id": "29a3d690d8454957a274be54578eef91",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 46,
+        "correct": 46,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "59886d32f3774db78cd64969e318548f",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 46,
+        "correct": 46,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "789e8121017a42b7b06b2f97c487e45f",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "SSH brute force",
+        "training_rows": 61,
+        "test_rows": 46,
+        "correct": 46,
+        "category_recall": 1.0,
+        "class_precision": 1.0,
+        "class_f1": 1.0,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "7e56818f34a34b15afb40631b75f529a",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 46,
+        "correct": 46,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "810a16e6ac9c4e878c34381461a82486",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "SSH brute force",
+        "training_rows": 61,
+        "test_rows": 46,
+        "correct": 46,
+        "category_recall": 1.0,
+        "class_precision": 0.9583333333333334,
+        "class_f1": 0.9787234042553191,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "a20b07337aa74846ba9106c8d777c9a8",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "SSH brute force",
+        "training_rows": 61,
+        "test_rows": 46,
+        "correct": 46,
+        "category_recall": 1.0,
+        "class_precision": 0.8846153846153846,
+        "class_f1": 0.9387755102040817,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "d1058feb72f745d1b9bd36b556b6f73e",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 46,
+        "correct": 46,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "ffb05210dfc049a094f26b0b1f309610",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "SSH brute force",
+        "training_rows": 61,
+        "test_rows": 46,
+        "correct": 46,
+        "category_recall": 1.0,
+        "class_precision": 1.0,
+        "class_f1": 1.0,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      }
+    ],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 5,
+    "name": "FTP brute force",
+    "description": "Repeated FTP login attempts.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "FTP-Patator"
+    ],
+    "observed_labels": [
+      "FTP-Patator"
+    ],
+    "retained_records": 3972,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Trained and evaluated",
+    "implementation": "Adapter available",
+    "training_status": "Trained",
+    "evaluation_status": "Evaluated",
+    "verified_models": [
+      "Hybrid QNN",
+      "QSVM",
+      "Random Forest",
+      "VQC"
+    ],
+    "evaluations": [
+      {
+        "model_id": "29a3d690d8454957a274be54578eef91",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 61,
+        "correct": 61,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "59886d32f3774db78cd64969e318548f",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 61,
+        "correct": 61,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "789e8121017a42b7b06b2f97c487e45f",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "FTP brute force",
+        "training_rows": 61,
+        "test_rows": 61,
+        "correct": 61,
+        "category_recall": 1.0,
+        "class_precision": 1.0,
+        "class_f1": 1.0,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "7e56818f34a34b15afb40631b75f529a",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 61,
+        "correct": 61,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "810a16e6ac9c4e878c34381461a82486",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "FTP brute force",
+        "training_rows": 61,
+        "test_rows": 61,
+        "correct": 61,
+        "category_recall": 1.0,
+        "class_precision": 0.9682539682539683,
+        "class_f1": 0.9838709677419355,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "a20b07337aa74846ba9106c8d777c9a8",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "FTP brute force",
+        "training_rows": 61,
+        "test_rows": 61,
+        "correct": 61,
+        "category_recall": 1.0,
+        "class_precision": 1.0,
+        "class_f1": 1.0,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "d1058feb72f745d1b9bd36b556b6f73e",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 61,
+        "correct": 61,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "ffb05210dfc049a094f26b0b1f309610",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "FTP brute force",
+        "training_rows": 61,
+        "test_rows": 61,
+        "correct": 61,
+        "category_recall": 1.0,
+        "class_precision": 1.0,
+        "class_f1": 1.0,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      }
+    ],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 6,
+    "name": "Botnet",
+    "description": "Traffic attributed to botnet activity.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "Bot",
+      "Botnet"
+    ],
+    "observed_labels": [
+      "Botnet"
+    ],
+    "retained_records": 736,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Trained and evaluated",
+    "implementation": "Adapter available",
+    "training_status": "Trained",
+    "evaluation_status": "Evaluated",
+    "verified_models": [
+      "Hybrid QNN",
+      "QSVM",
+      "Random Forest",
+      "VQC"
+    ],
+    "evaluations": [
+      {
+        "model_id": "29a3d690d8454957a274be54578eef91",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 12,
+        "correct": 12,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "59886d32f3774db78cd64969e318548f",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 12,
+        "correct": 12,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "789e8121017a42b7b06b2f97c487e45f",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Botnet",
+        "training_rows": 61,
+        "test_rows": 12,
+        "correct": 12,
+        "category_recall": 1.0,
+        "class_precision": 1.0,
+        "class_f1": 1.0,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "7e56818f34a34b15afb40631b75f529a",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 12,
+        "correct": 12,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "810a16e6ac9c4e878c34381461a82486",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Botnet",
+        "training_rows": 61,
+        "test_rows": 12,
+        "correct": 12,
+        "category_recall": 1.0,
+        "class_precision": 0.8,
+        "class_f1": 0.8888888888888888,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "a20b07337aa74846ba9106c8d777c9a8",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Botnet",
+        "training_rows": 61,
+        "test_rows": 12,
+        "correct": 12,
+        "category_recall": 1.0,
+        "class_precision": 0.4444444444444444,
+        "class_f1": 0.6153846153846154,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "d1058feb72f745d1b9bd36b556b6f73e",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 12,
+        "correct": 12,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "ffb05210dfc049a094f26b0b1f309610",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "Botnet",
+        "training_rows": 61,
+        "test_rows": 12,
+        "correct": 12,
+        "category_recall": 1.0,
+        "class_precision": 1.0,
+        "class_f1": 1.0,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      }
+    ],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 7,
+    "name": "HTTP/Web brute force",
+    "description": "Repeated web application login attempts.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "Web Attack – Brute Force"
+    ],
+    "observed_labels": [
+      "Web Attack - Brute Force"
+    ],
+    "retained_records": 73,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Trained and evaluated",
+    "implementation": "Adapter available",
+    "training_status": "Trained",
+    "evaluation_status": "Evaluated",
+    "verified_models": [
+      "Hybrid QNN",
+      "QSVM",
+      "Random Forest",
+      "VQC"
+    ],
+    "evaluations": [
+      {
+        "model_id": "29a3d690d8454957a274be54578eef91",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 2,
+        "correct": 2,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "59886d32f3774db78cd64969e318548f",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 2,
+        "correct": 2,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "789e8121017a42b7b06b2f97c487e45f",
+        "algorithm": "Random Forest",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "HTTP/Web brute force",
+        "training_rows": 51,
+        "test_rows": 2,
+        "correct": 2,
+        "category_recall": 1.0,
+        "class_precision": 0.3333333333333333,
+        "class_f1": 0.5,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "7e56818f34a34b15afb40631b75f529a",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 2,
+        "correct": 0,
+        "category_recall": 0.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "810a16e6ac9c4e878c34381461a82486",
+        "algorithm": "Hybrid QNN",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "HTTP/Web brute force",
+        "training_rows": 51,
+        "test_rows": 2,
+        "correct": 2,
+        "category_recall": 1.0,
+        "class_precision": 0.5,
+        "class_f1": 0.6666666666666666,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "a20b07337aa74846ba9106c8d777c9a8",
+        "algorithm": "VQC",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "HTTP/Web brute force",
+        "training_rows": 51,
+        "test_rows": 2,
+        "correct": 2,
+        "category_recall": 1.0,
+        "class_precision": 1.0,
+        "class_f1": 1.0,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      },
+      {
+        "model_id": "d1058feb72f745d1b9bd36b556b6f73e",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "binary",
+        "target_measured": "Malicious",
+        "training_rows": 23,
+        "test_rows": 2,
+        "correct": 2,
+        "category_recall": 1.0,
+        "class_precision": null,
+        "class_f1": null,
+        "features": [
+          "bwd packet length max",
+          "bwd packet length mean",
+          "bwd packet length std",
+          "syn flag count"
+        ]
+      },
+      {
+        "model_id": "ffb05210dfc049a094f26b0b1f309610",
+        "algorithm": "QSVM",
+        "dataset": "CICIDS2017 corrected (Liu et al. 2022)",
+        "mode": "multiclass",
+        "target_measured": "HTTP/Web brute force",
+        "training_rows": 51,
+        "test_rows": 2,
+        "correct": 2,
+        "category_recall": 1.0,
+        "class_precision": 0.6666666666666666,
+        "class_f1": 0.8,
+        "features": [
+          "total fwd packets",
+          "total backward packets",
+          "total length of bwd packets",
+          "bwd packet length mean",
+          "down up ratio",
+          "ack flag count"
+        ]
+      }
+    ],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 8,
+    "name": "SQL injection",
+    "description": "Database queries injected through application input.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "Web Attack – Sql Injection"
+    ],
+    "observed_labels": [
+      "Web Attack - SQL Injection"
+    ],
+    "retained_records": 13,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Insufficient data",
+    "implementation": "Adapter available",
+    "training_status": "No evaluated training artifact",
+    "evaluation_status": "Pending",
+    "verified_models": [],
+    "evaluations": [],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 9,
+    "name": "Cross-site scripting",
+    "description": "Script injection into web content.",
+    "datasets": [
+      "CICIDS2017",
+      "CICIDS2017 corrected (Liu et al. 2022)"
+    ],
+    "known_labels": [
+      "Web Attack – XSS"
+    ],
+    "observed_labels": [
+      "Web Attack - XSS"
+    ],
+    "retained_records": 18,
+    "candidate_schemas": {
+      "cicids2017-corrected-liu-et-al-2022-0c839c8d11efb7a6535c": [
+        "flow duration",
+        "total fwd packets",
+        "total backward packets",
+        "total length of fwd packets",
+        "total length of bwd packets",
+        "fwd packet length max",
+        "fwd packet length mean",
+        "fwd packet length std",
+        "bwd packet length max",
+        "bwd packet length mean",
+        "bwd packet length std",
+        "flow bytes s",
+        "flow packets s",
+        "flow iat mean",
+        "flow iat std",
+        "fwd iat mean",
+        "bwd iat mean",
+        "packet length mean",
+        "packet length variance",
+        "average packet size",
+        "down up ratio",
+        "active mean",
+        "idle mean",
+        "syn flag count",
+        "ack flag count"
+      ]
+    },
+    "status": "Insufficient data",
+    "implementation": "Adapter available",
+    "training_status": "No evaluated training artifact",
+    "evaluation_status": "Pending",
+    "verified_models": [],
+    "evaluations": [],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 10,
+    "name": "ARP spoofing",
+    "description": "Forged ARP mappings on a local network.",
+    "datasets": [
+      "CICIoT2023"
+    ],
+    "known_labels": [
+      "MITM-ArpSpoofing"
+    ],
+    "observed_labels": [],
+    "retained_records": 0,
+    "candidate_schemas": {},
+    "status": "Dataset unavailable",
+    "implementation": "Adapter available",
+    "training_status": "No evaluated training artifact",
+    "evaluation_status": "Pending",
+    "verified_models": [],
+    "evaluations": [],
+    "limitation": "Capture conditions and small held-out class counts can limit generalization."
+  },
+  {
+    "class_id": 11,
+    "name": "DNS tunnelling",
+    "description": "Traffic carried through DNS queries.",
+    "datasets": [
+      "CIC-Bell-DNS-EXF-2021"
+    ],
+    "known_labels": [],
+    "observed_labels": [],
+    "retained_records": 0,
+    "candidate_schemas": {},
+    "status": "Not implemented",
+    "implementation": "Planned",
+    "training_status": "No evaluated training artifact",
+    "evaluation_status": "Pending",
+    "verified_models": [],
+    "evaluations": [],
+    "limitation": "Compatible DNS annotations and schema required. Results would cover DNS methods only."
+  },
+  {
+    "class_id": 12,
+    "name": "Network data exfiltration",
+    "description": "Transfer of data out of a monitored network.",
+    "datasets": [
+      "CIC-Bell-DNS-EXF-2021"
+    ],
+    "known_labels": [],
+    "observed_labels": [],
+    "retained_records": 0,
+    "candidate_schemas": {},
+    "status": "Not implemented",
+    "implementation": "Planned",
+    "training_status": "No evaluated training artifact",
+    "evaluation_status": "Pending",
+    "verified_models": [],
+    "evaluations": [],
+    "limitation": "Compatible DNS annotations and schema required. Results would cover DNS methods only."
+  }
+]
